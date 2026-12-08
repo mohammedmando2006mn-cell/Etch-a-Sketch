@@ -1,0 +1,50 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(54, 53, 53);
+  color: white;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 640px; /* Total width of your grid */
+  height: 640px; /* Total height of your grid */
+  border: 0px;
+  background-color: white;
+}
+
+.box {
+  /* 100% / 16 = 6.25% per column */
+  flex: 0 0 6.25%;
+  height: 6.25%;
+  box-sizing: border-box;
+  border: 0px solid #eee; /* Optional grid lines */
+}
+.forBtn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #1e293b;
+  background-color: #f8fafc;
+  border: 2px solid #1e293b;
+  border-radius: 8px;
+  box-shadow: 0 4px 0 #1e293b;
+  cursor: pointer;
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.1s ease,
+    background-color 0.2s ease;
+}
+
+.forBtn:hover {
+  background-color: #e2e8f0;
+}
+
+.forBtn:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 #1e293b;
+}
